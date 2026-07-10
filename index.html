@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CraftDesk — A personal Etsy seller productivity tool for bulk listing management, inventory sync, and shop optimization.">
+    <meta name="keywords" content="Etsy seller tool, bulk listing, shop management, inventory, productivity">
+    <meta name="author" content="CraftDesk">
+    <title>CraftDesk — Etsy Seller Listing Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient glow effects -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                        <rect x="2" y="2" width="24" height="24" rx="6" stroke="url(#logoGrad)" stroke-width="2.5"/>
+                        <path d="M9 9h4v10H9V9zm6 0h4v10h-4V9z" fill="url(#logoGrad)"/>
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0" y1="0" x2="28" y2="28">
+                                <stop stop-color="#F97316"/>
+                                <stop offset="1" stop-color="#FB923C"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span>CraftDesk</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#privacy">Privacy</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero">
+        <div class="hero-container">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Personal Seller Tool
+            </div>
+            <h1>
+                Manage Your Etsy Shop
+                <span class="gradient-text">Effortlessly</span>
+            </h1>
+            <p class="hero-subtitle">
+                CraftDesk is a personal productivity tool built for Etsy sellers to streamline 
+                bulk listing creation, inventory management, and shop optimization — all from one place.
+            </p>
+            <div class="hero-actions">
+                <a href="#features" class="btn btn-primary">
+                    Explore Features
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#how-it-works" class="btn btn-secondary">Learn More</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">10x</span>
+                    <span class="stat-label">Faster Uploads</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">Bulk</span>
+                    <span class="stat-label">Listing Support</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Etsy API Compliant</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero visual -->
+        <div class="hero-visual">
+            <div class="dashboard-mockup">
+                <div class="mockup-header">
+                    <div class="mockup-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="mockup-title">CraftDesk Dashboard</div>
+                </div>
+                <div class="mockup-body">
+                    <div class="mockup-sidebar">
+                        <div class="sidebar-item active">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="1" width="6" height="6" rx="1"/><rect x="9" y="1" width="6" height="6" rx="1"/><rect x="1" y="9" width="6" height="6" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
+                            Listings
+                        </div>
+                        <div class="sidebar-item">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2h12v3H2zM2 7h12v3H2zM2 12h12v3H2z"/></svg>
+                            Bulk Upload
+                        </div>
+                        <div class="sidebar-item">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><circle cx="8" cy="8" r="6"/></svg>
+                            Inventory
+                        </div>
+                    </div>
+                    <div class="mockup-content">
+                        <div class="mockup-row header-row">
+                            <span>Product</span><span>Status</span><span>Price</span><span>Stock</span>
+                        </div>
+                        <div class="mockup-row">
+                            <span class="product-name">Digital Art Print — Sunset</span>
+                            <span class="status-badge active">Active</span>
+                            <span>$12.99</span>
+                            <span>∞</span>
+                        </div>
+                        <div class="mockup-row">
+                            <span class="product-name">Watercolor Bundle Pack</span>
+                            <span class="status-badge active">Active</span>
+                            <span>$24.99</span>
+                            <span>∞</span>
+                        </div>
+                        <div class="mockup-row">
+                            <span class="product-name">Minimalist Wall Art Set</span>
+                            <span class="status-badge draft">Draft</span>
+                            <span>$18.50</span>
+                            <span>∞</span>
+                        </div>
+                        <div class="mockup-row">
+                            <span class="product-name">Botanical Illustration Kit</span>
+                            <span class="status-badge active">Active</span>
+                            <span>$9.99</span>
+                            <span>∞</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Features</span>
+                <h2>Everything You Need to<br><span class="gradient-text">Run Your Shop Smarter</span></h2>
+                <p>Built specifically for Etsy sellers who want to save time and focus on creating.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card feature-highlight">
+                    <div class="feature-icon orange">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke-linecap="round" stroke-linejoin="round"/>
+                            <polyline points="14 2 14 8 20 8" stroke-linecap="round" stroke-linejoin="round"/>
+                            <line x1="12" y1="18" x2="12" y2="12" stroke-linecap="round"/>
+                            <line x1="9" y1="15" x2="15" y2="15" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Bulk Listing Upload</h3>
+                    <p>Prepare listings in a spreadsheet and upload dozens of products at once. No more creating listings one by one.</p>
+                    <div class="feature-tag">Core Feature</div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon blue">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke-linecap="round" stroke-linejoin="round"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96" stroke-linecap="round" stroke-linejoin="round"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Inventory Sync</h3>
+                    <p>Keep stock quantities, pricing, and variations synchronized across your entire catalog from one dashboard.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon green">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8" stroke-linecap="round" stroke-linejoin="round"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Listing Optimization</h3>
+                    <p>Analyze and improve your titles, tags, and descriptions for better visibility in Etsy search results.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon purple">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="8.5" cy="8.5" r="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <polyline points="21 15 16 10 5 21" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Image Management</h3>
+                    <p>Upload and organize listing images programmatically. Batch process mockups and product photos efficiently.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon red">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round"/>
+                            <polyline points="9 12 11 14 15 10" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Secure & Private</h3>
+                    <p>OAuth 2.0 authentication ensures only your own shop data is accessed. No third-party data collection.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon yellow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Fast & Lightweight</h3>
+                    <p>Built as a lightweight desktop application. No bloated SaaS subscriptions — runs directly on your machine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">How It Works</span>
+                <h2>Simple <span class="gradient-text">Three-Step</span> Workflow</h2>
+                <p>From spreadsheet to live listings in minutes, not hours.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Prepare Your Data</h3>
+                        <p>Organize your listings in a CSV or Excel spreadsheet — titles, descriptions, tags, prices, and image paths.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="code-block">
+                            <div class="code-header">
+                                <span>listings.csv</span>
+                            </div>
+                            <pre><code>title,price,tags,qty
+"Sunset Art Print",12.99,"art,print",∞
+"Watercolor Set",24.99,"bundle,art",∞
+"Wall Art Kit",18.50,"minimal,decor",∞</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Authenticate Securely</h3>
+                        <p>Connect your Etsy account via OAuth 2.0. CraftDesk only accesses your own shop — never other sellers' data.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="auth-visual">
+                            <div class="auth-flow">
+                                <div class="auth-node you">You</div>
+                                <div class="auth-arrow">→</div>
+                                <div class="auth-node oauth">OAuth 2.0</div>
+                                <div class="auth-arrow">→</div>
+                                <div class="auth-node etsy">Etsy</div>
+                            </div>
+                            <div class="auth-label">Secure Authentication</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Upload & Manage</h3>
+                        <p>One click to bulk upload all listings. Monitor status, edit details, and manage inventory from the dashboard.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="upload-visual">
+                            <div class="upload-progress">
+                                <div class="progress-item done">
+                                    <span class="check">✓</span> Sunset Art Print
+                                </div>
+                                <div class="progress-item done">
+                                    <span class="check">✓</span> Watercolor Set
+                                </div>
+                                <div class="progress-item active">
+                                    <span class="spinner"></span> Wall Art Kit
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Section -->
+    <section id="privacy">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Privacy & Compliance</span>
+                <h2>Your Data, <span class="gradient-text">Your Control</span></h2>
+                <p>Built with security and Etsy API compliance at the core.</p>
+            </div>
+
+            <div class="privacy-grid">
+                <div class="privacy-card">
+                    <div class="privacy-icon">🔒</div>
+                    <h3>OAuth 2.0 Only</h3>
+                    <p>Secure authentication through Etsy's official OAuth 2.0 flow. Your credentials are never stored locally.</p>
+                </div>
+                <div class="privacy-card">
+                    <div class="privacy-icon">🛡️</div>
+                    <h3>Own Shop Only</h3>
+                    <p>CraftDesk only accesses your authenticated shop's data. No third-party seller data is ever accessed or stored.</p>
+                </div>
+                <div class="privacy-card">
+                    <div class="privacy-icon">📋</div>
+                    <h3>API Compliant</h3>
+                    <p>Fully compliant with Etsy's API Terms of Use, Developer Policy, and rate limiting guidelines.</p>
+                </div>
+                <div class="privacy-card">
+                    <div class="privacy-icon">💻</div>
+                    <h3>Local Processing</h3>
+                    <p>All data processing happens locally on your machine. No cloud servers, no data collection, no tracking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Usage Section -->
+    <section id="api-usage">
+        <div class="section-container">
+            <div class="api-info-card">
+                <h2>Etsy API Usage</h2>
+                <p>CraftDesk uses the following Etsy Open API v3 scopes to function:</p>
+                <div class="scope-grid">
+                    <div class="scope-item">
+                        <code>shops_r</code>
+                        <span>Read shop information for dashboard display</span>
+                    </div>
+                    <div class="scope-item">
+                        <code>listings_r</code>
+                        <span>Read existing listings for review and optimization</span>
+                    </div>
+                    <div class="scope-item">
+                        <code>listings_w</code>
+                        <span>Create and update listings on behalf of authenticated seller</span>
+                    </div>
+                    <div class="scope-item">
+                        <code>listings_d</code>
+                        <span>Delete listings when requested by the seller</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer id="contact">
+        <div class="section-container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <div class="logo-icon">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                <rect x="2" y="2" width="24" height="24" rx="6" stroke="url(#logoGrad2)" stroke-width="2.5"/>
+                                <path d="M9 9h4v10H9V9zm6 0h4v10h-4V9z" fill="url(#logoGrad2)"/>
+                                <defs>
+                                    <linearGradient id="logoGrad2" x1="0" y1="0" x2="28" y2="28">
+                                        <stop stop-color="#F97316"/>
+                                        <stop offset="1" stop-color="#FB923C"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <span>CraftDesk</span>
+                    </div>
+                    <p>A personal Etsy seller productivity tool for efficient shop management.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#features">Features</a>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#privacy">Privacy</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>For questions or support:</p>
+                    <a href="mailto:your-email@example.com" class="contact-email">your-email@example.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CraftDesk. Personal Etsy seller tool. Not affiliated with Etsy, Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
